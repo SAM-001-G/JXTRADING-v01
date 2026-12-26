@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "buildCommand": "pnpm --filter @jxtrading/web build",
+  "outputDirectory": "apps/web/dist",
+  "installCommand": "pnpm install"
+}
