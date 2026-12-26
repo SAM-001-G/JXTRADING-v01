@@ -1,3 +1,5 @@
+export * from "./db";
+
 export type AccountType = "demo" | "real";
 
 export interface WorkerHealth {

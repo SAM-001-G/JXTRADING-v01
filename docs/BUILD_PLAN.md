@@ -7,7 +7,11 @@
 - Vercel and Railway deployment entry points
 
 ## Next implementation phases
-1. Supabase schema, RLS policies, profiles and broker-account model.
+1. ✅ Supabase schema, RLS policies, profiles and broker-account model.
+   See `supabase/migrations/20261226092246_core_schema.sql`. Verified
+   locally against real Postgres (`supabase/tests/run_rls_tests.sh`);
+   **not yet applied to any live Supabase project** — pending project
+   confirmation.
 2. Deriv OAuth and WebSocket client with server-side token handling.
 3. Shared order/execution engine, idempotency and audit trail.
 4. Risk engine, per-user limits, kill switch and worker recovery.
